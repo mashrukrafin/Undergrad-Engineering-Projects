@@ -42,7 +42,7 @@ DC and transient simulations were performed to verify the circuit's functionalit
 The CMOS NOR gate layout was implemented using Cadence Virtuoso.
 
 <p align="center">
-  <img src="Layout/Screenshot.png">
+  <img src="Layout/Screenshot%202026-12-06%20222835.png">
   <br>
   <em>Figure 5: CMOS NOR Gate Layout</em>
 </p>
@@ -52,13 +52,13 @@ The CMOS NOR gate layout was implemented using Cadence Virtuoso.
 The layout was verified using Design Rule Check (DRC) and Layout Versus Schematic (LVS).
 
 <p align="center">
-  <img src="DRC-LVS%20Verification/DRC-Screenshot.png">
+  <img src="Screenshot%202026-12-06%20222927.png">
   <br>
   <em>Figure 6: DRC Verification Result</em>
 </p>
 
 <p align="center">
-  <img src="DRC-LVS%20Verification/LVS-Screenshot.png">
+  <img src="Screenshot%202026-12-06%20223016.png">
   <br>
   <em>Figure 7: LVS Verification Result</em>
 </p>
