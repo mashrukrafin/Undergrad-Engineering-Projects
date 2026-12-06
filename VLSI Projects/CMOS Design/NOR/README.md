@@ -1,23 +1,64 @@
 
+# CMOS NOR Gate Design and Layout
 
-# CMOS NOR Gate
+## 1. Schematic Design
 
-## Schematic
-![CMOS NOR Gate Schematic](Schematic/Screenshot%202026-11-15%20125715.png)
+The transistor-level CMOS NOR gate schematic was developed using Cadence Virtuoso.
 
-## Symbol
-![CMOS NOR Gate Symbol](Schem-symbol/Screenshot%202026-11-15%20125727.png)
+<p align="center">
+  <img src="Schematic/Screenshot%202026-11-15%20125715.png">
+  <br>
+  <em>Figure 1: CMOS NOR Gate Schematic</em>
+</p>
 
-![CMOS NOR Gate Symbol](Schem-symbol/Screenshot%202026-11-15%20125653.png)
+## 2. Symbol Generation
 
-## DC and Transient Analysis
-![DC and Transient Analysis](DC-trans%20analysis/Screenshot%202026-11-15%20125543.png)
+The schematic was used to generate the corresponding circuit symbol.
 
+<p align="center">
+  <img src="Schem-symbol/Screenshot%202026-11-15%20125727.png">
+  <br>
+  <em>Figure 2: CMOS NOR Gate Symbol</em>
+</p>
 
+<p align="center">
+  <img src="Schem-symbol/Screenshot%202026-11-15%20125653.png">
+  <br>
+  <em>Figure 3: Symbol Configuration</em>
+</p>
 
-## Layout
-![CMOS NOR Gate Layout](Layout/Screenshot.png)
+## 3. DC and Transient Analysis
 
-## DRC and LVS Verification
-![DRC Result](DRC-LVS%20Verification/DRC-Screenshot.png)
-![LVS Result](DRC-LVS%20Verification/LVS-Screenshot.png)
+DC and transient simulations were performed to verify the circuit's functionality.
+
+<p align="center">
+  <img src="DC-trans%20analysis/Screenshot%202026-11-15%20125543.png">
+  <br>
+  <em>Figure 4: DC and Transient Simulation Results</em>
+</p>
+
+## 4. Custom Layout
+
+The CMOS NOR gate layout was implemented using Cadence Virtuoso.
+
+<p align="center">
+  <img src="Layout/Screenshot.png">
+  <br>
+  <em>Figure 5: CMOS NOR Gate Layout</em>
+</p>
+
+## 5. Physical Verification
+
+The layout was verified using Design Rule Check (DRC) and Layout Versus Schematic (LVS).
+
+<p align="center">
+  <img src="DRC-LVS%20Verification/DRC-Screenshot.png">
+  <br>
+  <em>Figure 6: DRC Verification Result</em>
+</p>
+
+<p align="center">
+  <img src="DRC-LVS%20Verification/LVS-Screenshot.png">
+  <br>
+  <em>Figure 7: LVS Verification Result</em>
+</p>
